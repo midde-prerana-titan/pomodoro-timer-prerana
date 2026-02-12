@@ -1,0 +1,23 @@
+:root{
+  --bg: #0f1724;
+  --card: linear-gradient(135deg,#1f2937,#111827);
+  --accent: #ff6b6b;
+  --muted: #9ca3af;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Arial;background:var(--bg);color:#fff;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.app{width:920px;padding:32px}
+.header{margin-bottom:20px;text-align:center}
+.header h1{font-size:36px;letter-spacing:1px}
+.main{display:grid;grid-template-columns:1fr 320px;gap:24px}
+.timer-card{background:var(--card);padding:32px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6);display:flex;flex-direction:column;align-items:center}
+.timer-display{font-size:72px;font-weight:700;color:var(--accent);margin-bottom:20px}
+.controls{display:flex;gap:12px}
+.btn{background:transparent;border:1px solid rgba(255,255,255,0.08);padding:10px 18px;border-radius:8px;color:#fff;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#ff9a9a);box-shadow:0 6px 18px rgba(255,107,107,0.15)}
+.settings{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px}
+.settings h2{margin-top:0;color:var(--muted)}
+.settings label{display:block;margin:12px 0;color:var(--muted)}
+.settings input[type=number]{width:100%;padding:8px;border-radius:6px;border:none}
+
+@media(max-width:900px){.app{width:100%;padding:16px}.main{grid-template-columns:1fr}}

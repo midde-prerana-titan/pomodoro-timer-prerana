@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Pomodoro</h1>
+      </header>
+
+      <main class="main">
+        <div class="timer-card">
+          <div class="timer-display">
+            <span id="minutes">25</span>:<span id="seconds">00</span>
+          </div>
+
+          <div class="controls">
+            <button id="startBtn" class="btn primary">Start</button>
+            <button id="pauseBtn" class="btn">Pause</button>
+            <button id="resetBtn" class="btn">Reset</button>
+          </div>
+        </div>
+
+        <aside class="settings">
+          <h2>Settings</h2>
+
+          <label>Custom Minutes:
+            <input type="number" id="customMinutes" min="1" max="180" value="25" />
+          </label>
+
+          <label>Notification Ringtone:
+            <select id="ringtoneSelect">
+              <option value="beep">Beep</option>
+              <option value="chime">Chime</option>
+              <option value="custom">Upload...</option>
+            </select>
+            <input type="file" id="ringtoneFile" accept="audio/*" style="display:none" />
+          </label>
+
+          <label>Alert Ringtone:
+            <select id="alertSelect">
+              <option value="ding">Ding</option>
+              <option value="alarm">Alarm</option>
+              <option value="custom">Upload...</option>
+            </select>
+            <input type="file" id="alertFile" accept="audio/*" style="display:none" />
+          </label>
+        </aside>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
